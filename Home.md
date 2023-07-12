@@ -9,9 +9,9 @@ Research and Exploratory Data Analysis
 
 Data Preprocessing
 * [Data Balancing](https://github.com/dtzwang/CIND820/blob/main/CIND820%20Data%20Balancing.ipynb)
-*>  Undersampling, Oversampling and SMOTE methods were used to test performance of models after sampling due to the large discrepancy between the counts positive and negative target variables
+** Undersampling, Oversampling and SMOTE methods were used to test performance of models after sampling due to the large discrepancy between the counts positive and negative target variables
 * [Data Scaling](https://github.com/dtzwang/CIND820/blob/main/CIND820_DataScaling.ipynb)
-*> Normalization and Standardization techniques were applied to test performance of models
+** Normalization and Standardization techniques were applied to test performance of models
 
 Model Tuning
 * [Feature Selection](https://github.com/dtzwang/CIND820/blob/main/CIND820_Feature_Selection.ipynb)
