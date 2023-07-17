@@ -8,7 +8,7 @@ Research and Exploratory Data Analysis
 * [EDA Report](https://github.com/dtzwang/CIND820/blob/main/eda_report.html)
 
 Final Documents
-* [Final Report]
+* [Final Report](https://github.com/dtzwang/CIND820/blob/main/CIND820%20Report.docx)
 * [Presentation]
 
 Data Preprocessing
@@ -28,5 +28,5 @@ Model Tuning
   * Brier's Score, Matthew's Correlation, variance of metrics were measured
 
 PCA
-* [PCA]
+* [PCA](https://github.com/dtzwang/CIND820/blob/main/CIND820_PCA.ipynb)
   * Exploration into PCA as a possible solution for condensing dimensionality was explored
