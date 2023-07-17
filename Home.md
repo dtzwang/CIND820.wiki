@@ -7,6 +7,9 @@ Research and Exploratory Data Analysis
 * [Literature Review](https://github.com/dtzwang/CIND820/blob/main/Literature%20Review.docx)
 * [EDA Report](https://github.com/dtzwang/CIND820/blob/main/eda_report.html)
 
+Results
+* [Final Results](https://github.com/dtzwang/CIND820/blob/main/Final%20Results.docx)
+
 Final Documents
 * [Final Report](https://github.com/dtzwang/CIND820/blob/main/CIND820%20Report.docx)
 * [Presentation]
