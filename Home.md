@@ -11,7 +11,7 @@ Results
 * [Final Results](https://github.com/dtzwang/CIND820/blob/main/Final%20Results.docx)
 
 Final Documents
-* [Final Report](https://github.com/dtzwang/CIND820/blob/main/CIND820%20Report.docx)
+* [Final Report](https://github.com/dtzwang/CIND820/blob/main/CIND820%20Report%20(UPDATED).docx)
 * [Presentation]
 
 Data Preprocessing
