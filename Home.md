@@ -12,7 +12,7 @@ Results
 
 Final Documents
 * [Final Report](https://github.com/dtzwang/CIND820/blob/main/CIND820%20Report%20(UPDATED).docx)
-* [Presentation]
+* [Presentation](https://github.com/dtzwang/CIND820/blob/main/CIND%20820%20Presentation.pptx)
 
 Data Preprocessing
 * [Data Balancing](https://github.com/dtzwang/CIND820/blob/main/CIND820%20Data%20Balancing.ipynb)
